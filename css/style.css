@@ -1,1 +1,29 @@
-/* Här skrivs all din CSS */
+div.låda{
+    height: 100vh;
+    display:grid;
+    gap: 15px;
+    padding: 50px;
+    grid-template-areas: 
+    'hd hd'
+    'sc sc'
+    'fo fo';
+    grid-template-rows: 10% 2000px 10%;
+    grid-template-columns: 100%;
+
+}
+
+.låda header{
+    grid-area: hd;
+    background-image: linear-gradient(to bottom,#261F33 70%,rgba(119, 76, 190, 0));
+}
+
+
+.låda main{
+    grid-area: sc;
+    background-color: #261F33;
+}
+
+.låda footer{
+    grid-area: fo;
+    background-color: #261F33;
+}
