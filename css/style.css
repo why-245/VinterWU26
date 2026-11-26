@@ -1,26 +1,50 @@
 div.låda{
-    height: 100vh;
+    height: 200vh;
     display:grid;
     gap: 15px;
-    padding: 50px;
+    padding: 0Svw;
     grid-template-areas: 
     'hd hd'
+    'in in'
     'sc sc'
     'fo fo';
-    grid-template-rows: 10% 2000px 10%;
+    grid-template-rows: 10% 15% 65% 10%;
     grid-template-columns: 100%;
+    background-image: url(https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Froutenote.com%2Fblog%2Fwp-content%2Fuploads%2F2021%2F01%2Ftim-toomey-eiY4KJ62P5Q-unsplash.jpg&f=1&nofb=1&ipt=50bc3bd15f70b6dcf2fce00586146936e6818840681c5cf1e67c324202e78655&ipo=images);
+    background-size:cover;
+}
 
+body {
+    margin: 0px;
+    background-color: black;
+}
+
+.låda invis{
+    background-color: rgba(0, 0, 0, 0);
+    grid-area: in;
 }
 
 .låda header{
+    top: 0;
     grid-area: hd;
+    position: fixed;
+    height: 20vh;
+    width: 100vw;
     background-image: linear-gradient(to bottom,#261F33 70%,rgba(119, 76, 190, 0));
+}
+
+.låda header h1 {
+    text-align: center;
+}
+
+.låda header a{
+    padding: 10px;
 }
 
 
 .låda main{
     grid-area: sc;
-    background-color: #261F33;
+    background-image: linear-gradient(to top,black 95%,rgba(0, 0, 0, 0));
 }
 
 .låda footer{
