@@ -1,8 +1,8 @@
 div.låda{
     height: 200vh;
+    width: 100vw;
     display:grid;
     gap: 15px;
-    padding: 0Svw;
     grid-template-areas: 
     'hd hd'
     'in in'
@@ -30,7 +30,7 @@ body {
     position: fixed;
     height: 20vh;
     width: 100vw;
-    background-image: linear-gradient(to bottom,#261F33 70%,rgba(119, 76, 190, 0));
+    background-image: linear-gradient(to bottom,#261F33 70% ,rgba(119,76, 190, 0));
 }
 
 .låda header h1 {
@@ -45,9 +45,53 @@ body {
 .låda main{
     grid-area: sc;
     background-image: linear-gradient(to top,black 95%,rgba(0, 0, 0, 0));
+    display: flex;
+    justify-content: center;
+
 }
+
+.musikflexbox{
+    margin: 10%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    height: 150px;
+    width: 80%;
+    background-color: rgba(119,76, 190, 0.2) ;
+}
+
+.musikflexbox img{
+    margin: 15px;
+    height: 80%;
+}
+
 
 .låda footer{
     grid-area: fo;
     background-color: #261F33;
 }
+
+
+.card{
+    background-color: white;
+    width: 220px;
+    height: 400px;
+    margin: 10px;
+    border-radius: 15px;
+    
+}
+
+
+.card-image{
+    height: 150px;
+    margin-bottom: 15px;
+    background-size: cover;
+
+}
+
+.bild_1{
+    background-image: url("../img/musik1.png");
+    border-radius: 15px 15px 0 0;
+}
+
